@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="saucedemo Automation">
+<!--    <test name="Login Test">-->
+<!--        <classes>-->
+<!--            <class name="TestRunner.loginTestRunner"/>-->
+<!--        </classes>-->
+
+<!--    </test>-->
+<!--    <test name="Login Test">-->
+<!--        <classes>-->
+<!--            <class name="TestRunner.loginTestRunnerCSV"/>-->
+<!--        </classes>-->
+
+<!--    </test>-->
+
+    <test name="Item Test">
+        <classes>
+            <class name="TestRunner.allitemTestRunner"/>
+        </classes>
+
+    </test>
+
+</suite>
